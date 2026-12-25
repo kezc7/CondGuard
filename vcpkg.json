@@ -1,0 +1,11 @@
+{
+  "name": "condguard",
+  "version-semver": "1.0.0",
+  "description": "Lossless, zero-trampoline SCRIPT_FUNCTION condition accelerator for Skyrim SE/AE/VR.",
+  "license": "GPL-3.0-or-later",
+  "dependencies": [
+    "commonlibsse-ng",
+    "spdlog",
+    "catch2"
+  ]
+}
